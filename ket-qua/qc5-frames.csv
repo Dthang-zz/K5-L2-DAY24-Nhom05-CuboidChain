@@ -1,0 +1,8 @@
+lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
+L1,s03f29,-,khong_phat_hien,,,,,,17 cụm điểm ngoài hộp đều là hàng rào cây/tán cây trên camera; frame thưa nhất L1 (3 hộp),Tạ Đức Thắng (QA lead),,Frame thưa nhất của phần việc
+L1,s01f45,F01,da_xac_minh,Pedestrian,23.0,E5,nang,[R-N05-02],"Người áo đỏ sau bãi xe đạp vỉa hè trái, thấy rõ trên cam01 và cam07; cụm 84 điểm cao 2.06 m tại (-11.2, -20.0) không có hộp",Tạ Đức Thắng (QA lead),,Frame bốc ngẫu nhiên seed 24106
+L1,s01f45,F02,da_xac_minh,Car,32.5,E5,chinh,[R-N05-02],"Xe van/SUV trắng cùng chiều phía sau sedan trắng, thấy trên cam01 và cam03; cụm 157 điểm (mặt đuôi y≈-32.3) tại (2.8, -32.4) không có hộp",Tạ Đức Thắng (QA lead),,Frame bốc ngẫu nhiên seed 24106
+L2,s03f40,F03,da_xac_minh,Cyclist,25.8,E5,nang,[R-N05-02],"Người đội mũ bảo hiểm lái xe máy sau xe trắng, thấy trên cam08 và cam09; cụm 48 điểm cao 1.50 m tại (-7.2, 24.8) không có hộp",Tạ Đức Thắng (QA lead),,Frame thưa nhất của phần việc
+L2,s05f35,-,khong_phat_hien,,,,,,"25 cụm ngoài hộp là hàng rào lá đỏ, thân cây, cột; xe van tối sau hàng rào (~31 m, cam08) không đủ điểm LiDAR riêng để xác minh",Tạ Đức Thắng (QA lead),,Frame bốc ngẫu nhiên seed 24106
+L3,s05f20,F04,cho_phan_xu,Pedestrian,14.8,E5,nang,[R-N05-02],"Bóng tối giống đầu/vai người sau hàng rào trước biển quảng cáo trên cam07; cụm 137 điểm cao 1.42 m tại (-13.0, -7.3); chưa đủ ảnh để xác nhận là người",Tạ Đức Thắng (QA lead),Coach,Frame thưa nhất của phần việc
+L3,s01f15,F05,da_xac_minh,Car,47.1,E5,chinh,[R-N05-02],"Sedan tối màu ở làn phải phía trước, thấy trên cam09; cụm 122 điểm (mặt xe y≈47) tại (3.2, 47.0) không có hộp",Tạ Đức Thắng (QA lead),,Frame bốc ngẫu nhiên seed 24106

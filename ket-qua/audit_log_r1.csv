@@ -1,0 +1,83 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s01f05,9565,Cyclist,Thang_1,Thang_2,2,E6,chinh,co,PL,Hộp Cyclist ở 37m trùng bụi cây bên lề phải trên cam05/cam09
+1,L1,s01f45,9598,Cyclist,Thang_1,Thang_2,2,E6,chinh,co,PL,Hộp Cyclist nằm lên trụ điện cạnh xe đạp trên cam01
+1,L1,s01f45,9600,Cyclist,Thang_1,Thang_2,2,E6,chinh,co,PL,Hộp Cyclist 38m bám vào tán cây dải phân cách trên cam05
+1,L1,s03f29,9611,Car,Thang_1,Thang_2,2,E6,chinh,co,PL,Hộp Car giả trên bụi cây rậm trong cam05
+1,L1,s01f05,9553,Car,Thang_1,Thang_2,2,E3,chinh,co,PL,"Chiều rộng w=1.67m nhỏ hơn chuẩn Car, nới lên 1.78m"
+1,L1,s01f05,9556,Car,Thang_1,Thang_2,2,E3,chinh,co,PL,Kích thước w=1.66m h=1.39m hơi hẹp so với thân xe
+1,L1,s01f05,9557,Car,Thang_1,Thang_2,2,E3,chinh,co,PL,"Chiều dài l=3.63m cắt đuôi xe, nới lên 4.10m (nhưng lỡ kéo chìm đáy z)"
+1,L1,s01f05,9558,Car,Thang_1,Thang_2,2,E2,chinh,co,T,"Đáy hộp lơ lửng dz=+0.33m trên xe van trắng, hạ chạm mặt đường"
+1,L1,s01f25,9577,Car,Thang_1,Thang_2,2,E2,chinh,co,T,Đáy hộp lơ lửng dz=+0.42m và bị xe trước che một phần
+1,L1,s01f25,9579,Car,Thang_1,Thang_2,2,E3,chinh,co,PL,"Chiều dài l=3.78m hơi ngắn cho Car, nới lên 4.15m"
+1,L1,s01f25,9580,Cyclist,Thang_1,Thang_2,2,E4,nang,co,T,Camera cam06 cho thấy người lái xe máy chứ không phải Car
+1,L1,s01f25,9584,Car,Thang_1,Thang_2,2,E3,chinh,co,PL,Chiều dài l=3.64m nhỏ hơn dải Car 3.8-5.3m
+1,L1,s01f25,9588,Pedestrian,Thang_1,Thang_2,2,E4,nang,co,T,"Camera cam06 xác nhận người đi bộ qua đường, không phải Cyclist"
+1,L1,s01f45,9591,Car,Thang_1,Thang_2,2,E3,chinh,co,PL,Kích thước l=3.62m h=1.36m nhỏ hơn khung xe thực tế
+1,L1,s01f45,9592,Car,Thang_1,Thang_2,2,E8,nhe,co,T,"Bị xe phía trước che khuất >20% trên cam03, bật occluded=1"
+1,L1,s01f45,9595,Car,Thang_1,Thang_2,2,E8,nhe,co,T,"Bị hàng xe trước che khuất phần lớn thân xe, bật occluded=1"
+1,L1,s01f45,9596,Car,Thang_1,Thang_2,2,E2,chinh,co,T,Đáy hộp cao hơn mặt đường dz=+0.38m ở view bên
+1,L1,s03f29,9609,Car,Thang_1,Thang_2,2,E3,chinh,co,PL,"SUV trắng có l=3.92m hơi ngắn, nới lên 4.25m"
+1,L1,s05f10,9615,Car,Thang_1,Thang_2,2,E3,chinh,co,PL,Chiều dài l=3.77m dưới ngưỡng tối thiểu Car 3.8m
+1,L1,s05f10,9616,Car,Thang_1,Thang_2,2,E8,nhe,co,T,"Xe xa 36m bị che khuất một phần trên cam03, bật occluded=1"
+1,L1,s05f10,9628,Car,Thang_1,Thang_2,2,E3,chinh,co,PL,"Chiều dài l=3.72m thiếu cạnh sau, nới lên 4.12m"
+1,L1,s05f10,9633,Car,Thang_1,Thang_2,2,E2,chinh,co,T,Đáy hộp lơ lửng dz=+0.45m ở góc nhìn bên trên cam05
+1,L1,s05f10,9636,Car,Thang_1,Thang_2,2,E3,chinh,co,PL,Chiều dài l=3.41m quá ngắn so với thân xe
+1,L1,s05f25,9654,Car,Thang_1,Thang_2,2,E1,nang,co,T,Xe cùng làn đi tới phía trước nhưng yaw=90deg quay ngược đuôi
+1,L1,s01f05,,Truck,Thang_1,Thang_2,2,E5,nang,co,T,Bỏ sót xe tải/buýt ở 15.9m trên cam05/cam09 (E5 nặng <=30m)
+1,L1,s01f05,,Truck,Thang_1,Thang_2,2,E5,nang,co,T,Bỏ sót xe tải trắng ở 29.4m bên trái cam03 (E5 nặng <=30m)
+1,L1,s01f25,,Cyclist,Thang_1,Thang_2,2,E5,nang,co,T,Bỏ sót xe máy gần 12.1m trên cam08 phía sau Mercedes
+1,L1,s01f25,,Cyclist,Thang_1,Thang_2,2,E5,nang,co,T,Bỏ sót người đi xe máy ở 15.4m trên cam08
+1,L2,s02f10,9668,Pedestrian,Thang_2,Thang_3,2,E6,chinh,co,PL,Hộp Pedestrian nằm vào khoảng trống giữa cột đèn và bốt giao thông trên cam07
+1,L2,s05f35,9721,Cyclist,Thang_2,Thang_3,2,E6,chinh,co,PL,Hộp Cyclist trên hàng rào cây tím dải phân cách trong cam06
+1,L2,s02f10,9657,Car,Thang_2,Thang_3,2,E2,chinh,co,T,Xe van nhỏ lơ lửng dz=+0.35m và chiều dài hụt 3.67m
+1,L2,s02f10,9661,Car,Thang_2,Thang_3,2,E8,nhe,co,T,Bị xe trước che khuất phần đầu/thân >20% trên cam03
+1,L2,s02f10,9663,Car,Thang_2,Thang_3,2,E3,chinh,co,PL,Chiều rộng w=1.63m hẹp hơn dải Car 1.7-2.1m
+1,L2,s02f30,9671,Car,Thang_2,Thang_3,2,E2,chinh,co,T,Đáy hộp lơ lửng dz=+0.45m tại điểm tiếp xúc bánh xe
+1,L2,s02f30,9677,Car,Thang_2,Thang_3,2,E2,chinh,co,T,Đáy hộp cao hơn mặt đường dz=+0.32m
+1,L2,s02f30,9679,Car,Thang_2,Thang_3,2,E3,chinh,co,PL,Chiều rộng w=1.49m nhỏ hơn ngưỡng Car 1.7m
+1,L2,s03f40,9684,Car,Thang_2,Thang_3,2,E3,chinh,co,PL,Chiều dài l=3.83m hơi hụt phần đầu xe trên cụm điểm
+1,L2,s03f40,9686,Car,Thang_2,Thang_3,2,E3,chinh,co,PL,Chiều dài l=3.71m nhỏ hơn chuẩn Car
+1,L2,s04f15,9694,Car,Thang_2,Thang_3,2,E8,nhe,co,T,Xe xa 36m bị xe trước che một phần trên cam03
+1,L2,s04f15,9697,Car,Thang_2,Thang_3,2,E1,nang,co,T,Xe làn đối diện đi chiều +y nhưng yaw=269deg quay ngược đầu
+1,L2,s04f15,9699,Car,Thang_2,Thang_3,2,E8,nhe,co,T,"Kiểm tra lại xe xa 44m bị che khuất, bật occluded=1 (nhưng lỡ xoay lệch yaw)"
+1,L2,s04f30,9703,Car,Thang_2,Thang_3,2,E3,chinh,co,PL,Chiều dài l=3.74m dưới dải Car 3.8m
+1,L2,s04f30,9705,Car,Thang_2,Thang_3,2,E2,chinh,co,T,Đáy hộp lơ lửng dz=+0.38m ở cam06
+1,L2,s04f30,9709,Car,Thang_2,Thang_3,2,E1,nang,co,T,Xe làn đối diện trong cam09 đi chiều +y nhưng yaw=272deg ngược đầu
+1,L2,s04f30,9713,Car,Thang_2,Thang_3,2,E2,chinh,co,T,Đáy hộp cao hơn mặt đường dz=+0.39m
+1,L3,s02f20,9746,Cyclist,Thang_3,Thang_1,2,E6,chinh,co,PL,Hộp Cyclist 20m nằm trong tán cây vỉa hè trái trên cam05
+1,L3,s05f00,9781,Cyclist,Thang_3,Thang_1,2,E6,chinh,co,PL,Hộp Cyclist lơ lửng +0.69m đè vào góc trước MPV trắng #9779 trên cam08
+1,L3,s02f20,9735,Car,Thang_3,Thang_1,2,E2,chinh,co,T,Đáy hộp lơ lửng dz=+0.34m so với mặt đường
+1,L3,s02f20,9737,Car,Thang_3,Thang_1,2,E2,chinh,co,T,Đáy hộp lơ lửng dz=+0.35m ở xe cận cảnh cam06
+1,L3,s02f20,9739,Car,Thang_3,Thang_1,2,E2,chinh,co,T,Hạ đáy dz=+0.33m chạm mặt đường (nhưng lỡ kéo lệch tâm x)
+1,L3,s02f20,9740,Car,Thang_3,Thang_1,2,E3,chinh,co,PL,Chiều cao h=1.39m thấp hơn nóc cụm điểm thực tế
+1,L3,s02f20,9743,Car,Thang_3,Thang_1,2,E3,chinh,co,PL,"Xe xa 42m có l=3.81m hơi ngắn, nới nhẹ lên 4.15m"
+1,L3,s03f10,9747,Car,Thang_3,Thang_1,2,E3,chinh,co,PL,Chiều dài l=3.60m và w=1.62m đều nhỏ hơn ngưỡng Car
+1,L3,s03f10,9751,Car,Thang_3,Thang_1,2,E3,chinh,co,PL,Chiều rộng w=1.67m nhỏ hơn chuẩn Car 1.7m
+1,L3,s03f10,9752,Car,Thang_3,Thang_1,2,E2,chinh,co,T,Xe van chở hàng lơ lửng dz=+0.40m và thiếu chiều cao nóc
+1,L3,s04f45,9761,Car,Thang_3,Thang_1,2,E3,chinh,co,PL,Chiều dài l=3.94m hơi ngắn so với thân xe
+1,L3,s05f00,9767,Car,Thang_3,Thang_1,2,E3,chinh,co,PL,Kích thước l=3.71m h=1.37m dưới ngưỡng chuẩn Car
+1,L3,s05f00,9778,Car,Thang_3,Thang_1,2,E1,nang,co,T,Xe phía trước trên cam03 đi chiều -y nhưng yaw=96deg quay ngược
+1,L3,s05f20,9782,Car,Thang_3,Thang_1,2,E3,chinh,co,PL,Kích thước l=3.64m h=1.38m nhỏ hơn chuẩn Car
+1,L3,s05f20,9787,Car,Thang_3,Thang_1,2,E3,chinh,co,PL,Kích thước l=3.73m w=1.60m hẹp hơn thân xe
+1,L1,s01f05,9557,Car,Thang_1,Thang_3,3,E2,chinh,co,K1,"K1 chỉnh chiều dài nhưng làm đáy chìm -0.35m dưới mặt đường, nâng lại đúng nền"
+1,L1,s01f05,9566,Car,Thang_1,Thang_3,3,E3,chinh,co,T,"Xe xa 49m bị hẹp w=1.69m, nới lên 1.78m và bật occluded"
+1,L1,s01f45,9597,Car,Thang_1,Thang_3,3,E3,chinh,co,T,Xe 36m bị hẹp w=1.67m và bị xe trước che một phần
+1,L1,s05f10,9630,Car,Thang_1,Thang_3,3,E8,nhe,co,T,"Bị xe gần che một phần trong cam05, K1 bỏ sót thuộc tính occluded"
+1,L2,s02f30,9682,Car,Thang_2,Thang_1,3,E2,chinh,co,T,"Đáy hộp cao hơn mặt đường dz=+0.31m, K1 bỏ lọt"
+1,L2,s04f15,9699,Car,Thang_2,Thang_1,3,E1,chinh,co,K1,"K1 lỡ xoay lệch yaw +42deg so với hướng đường đối diện, chỉnh lại 89.3deg"
+1,L2,s04f30,9711,Car,Thang_2,Thang_1,3,E1,nang,co,T,Xe xa 48m quay ngược đầu (270deg thay vì 90deg) và lơ lửng dz=+0.44m
+1,L3,s05f20,9786,Car,Thang_3,Thang_2,3,E6,chinh,co,T,"Hộp Car ở 34m nằm trên bụi cây ven đường, K1 bỏ sót chưa xóa"
+1,L3,s01f15,9729,Car,Thang_3,Thang_2,3,E2,chinh,co,T,"Đáy hộp chìm dưới mặt đường dz=-0.35m, K1 bỏ lọt"
+1,L3,s01f15,9732,Car,Thang_3,Thang_2,3,E8,nhe,co,T,"Xe xa 38m khuất một phần sau xe trước trên cam06, bật occluded=1"
+1,L3,s02f20,9739,Car,Thang_3,Thang_2,3,E7,chinh,co,K1,"K1 hạ đáy nhưng kéo lệch tâm x sang trái +0.65m khỏi cụm điểm xe, dời về 3.89"
+1,L3,s02f20,9742,Car,Thang_3,Thang_2,3,E1,nang,co,T,"Xe xa 32m quay ngược đầu 94.8deg và lơ lửng dz=+0.44m, K1 bỏ lọt"
+1,L3,s02f20,9745,Car,Thang_3,Thang_2,3,E3,chinh,co,T,Xe xa 39m có w=1.65m hẹp dưới ngưỡng Car
+1,L3,s03f10,9755,Car,Thang_3,Thang_2,3,E3,chinh,co,T,Xe 28m có w=1.69m hẹp dưới 1.70m và bị che khuất
+1,L1,s01f25,9794,Bus,Thang_1,Thang_3,3,E6,chinh,co,T,"Hộp Bus #9794 do T vẽ nhầm lên dải phân cách ngã tư trên cam05/cam09, K1 bỏ sót chưa xóa"
+1,L1,s01f05,9803,Truck,Thang_1,Thang_3,3,E6,chinh,co,K1,K1 tạo nhầm hộp Truck #9803 từ dải bó vỉa và cột đèn tín hiệu trên cam09
+1,L1,s01f05,9804,Truck,Thang_1,Thang_3,3,E6,chinh,co,K1,K1 tạo nhầm hộp Truck #9804 từ tán cây dải phân cách tại -29m trên cam03
+1,L1,s01f25,9580,Cyclist,Thang_1,Thang_3,3,E7,chinh,co,K1,"K1 đổi nhãn sang Cyclist tại tâm cũ (28.00,-13.25) làm hộp rỗng điểm; K2 dời về cụm xe máy (26.32,-13.45) trên cam06"
+1,L2,s02f30,9681,Car,Thang_2,Thang_1,3,E2,chinh,co,T,"Xe xa 42m lơ lửng dz=+0.84m và thiếu chiều cao nóc h=1.47m làm rơi điểm phản xạ trên cam09, K1 bỏ lọt; hạ đáy và nâng h=1.65m"
+1,L2,s04f30,9712,Cyclist,Thang_2,Thang_1,3,E7,chinh,co,T,"T đổi nhãn sang Cyclist tại tâm Car cũ (-5.94,6.84) lệch khỏi xe máy trắng trên cam08/cam09; K1 bỏ lọt, K2 dời về (-4.55,6.45)"
+1,L3,s05f00,9779,Car,Thang_3,Thang_2,3,E6,chinh,co,PL,"Hộp Car #9779 của pre-label bám nhầm hàng rào bụi cây dải phân cách trên cam01/cam06, K1 bỏ lọt chưa xóa"
+1,L3,s05f20,9802,Bus,Thang_3,Thang_2,3,E6,chinh,co,T,"T tạo nhầm hộp Bus #9802 lên tán cây ven đường trong cam06, K1 bỏ lọt chưa xóa"

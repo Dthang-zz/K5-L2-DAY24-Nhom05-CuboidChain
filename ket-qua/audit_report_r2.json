@@ -1,0 +1,51 @@
+{
+  "loi_tac_gia": [
+    {
+      "tac_gia": "Thang_1",
+      "ma_loi": "E3",
+      "so_loi": 2
+    },
+    {
+      "tac_gia": "Thang_1",
+      "ma_loi": "E5",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "Thang_2",
+      "ma_loi": "E3",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "Thang_2",
+      "ma_loi": "E8",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "Thang_3",
+      "ma_loi": "E3",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "Thang_3",
+      "ma_loi": "E8",
+      "so_loi": 1
+    }
+  ],
+  "loi_con_ton_sau_k1": [
+    {
+      "k1": "Thang_1",
+      "ma_loi": "E3",
+      "so_loi": 1
+    },
+    {
+      "k1": "Thang_2",
+      "ma_loi": "E3",
+      "so_loi": 1
+    },
+    {
+      "k1": "Thang_3",
+      "ma_loi": "E3",
+      "so_loi": 1
+    }
+  ]
+}

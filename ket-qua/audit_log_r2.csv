@@ -1,0 +1,9 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L1,s05f25,9647,Cyclist,Thang_1,Thang_3,2,E3,chinh,co,T,Cyclist 15.1m (<=30m Đơn A ±10%): l=2.04m h=1.75m vượt >10% so với cụm thật 1.73x1.51m trên cam08,khong
+2,L1,s01f05,,Car,Thang_1,Thang_3,2,E5,chinh,co,T,Xe minivan trắng 72 điểm ở 45.8m (cam01/cam06) bị T bỏ sót từ Vòng 1,khong
+2,L2,s04f30,9707,Car,Thang_2,Thang_1,2,E8,nhe,co,T,"SUV đen trên cam09 bị BMW trắng che >25% và hơi ngắn thân l=3.99m, bật occluded=1 và nới l=4.18m",khong
+2,L3,s01f15,9731,Car,Thang_3,Thang_2,2,E8,nhe,co,T,Xe xa 34.5m bị xe sedan bạc #9730 che khuất >50% trên cam09 nhưng T chưa bật occluded=1,khong
+2,L1,s01f05,9558,Car,Thang_1,Thang_2,3,E3,chinh,co,T,"Xe van bạc trên cam06 hụt nóc h=1.75m và đuôi l=4.22m so với cụm điểm (nóc tới -0.35m), K1 bỏ lọt",khong
+2,L1,s01f05,9807,Car,Thang_1,Thang_2,3,E8,nhe,co,K1,K1 mới thêm hộp minivan 45.8m ở s01f05 nhưng quên bật occluded=1 dù bị dải cây/lan can che phần gầm >20%,khong
+2,L2,s02f10,9661,Car,Thang_2,Thang_3,3,E3,chinh,co,T,"MPV đỏ mận 17.5m (<=30m) có cụm điểm nóc đạt 1.74m trên cam01/Side view, h=1.47m bị thấp hơn >15%; K1 bỏ lọt",khong
+2,L3,s04f45,9760,Car,Thang_3,Thang_1,3,E3,chinh,co,T,"BMW X3/X5 trắng ở 7.2m (<=30m) có 105 điểm nóc vượt cao hơn 1.52m lên 1.65m, nâng h=1.66m khớp cụm điểm; K1 bỏ lọt",khong
